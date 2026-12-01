@@ -1,0 +1,28 @@
+{
+  "minecraft": "1.21.1",
+  "upstream": "1.11.2",
+  "candidate": "CatalogueTranslationExpansion-1.0.2-neoforge-mc1.21.1-search.jar",
+  "sha256": "95f8c1d998d90bfe63017c6e7daf4665b1409d9077318cab1d8c6df8329e1eb4",
+  "locales": 108,
+  "entries": 3234,
+  "official_overlap": 0,
+  "obsolete_keys": 0,
+  "previous_beta_runtime_passed": true,
+  "stable_artifact_runtime_tested": true,
+  "publication_ready": true,
+  "client_startup_passed": true,
+  "accent_insensitive_search_passed": true,
+  "language_switch_fr_fr_passed": true,
+  "mod_menu_opened": true,
+  "mod_menu_search_passed": true,
+  "release_stage": "release",
+  "tested_loader": "NeoForge 21.1.248",
+  "tested_java": 21,
+  "curseforge_project_id": 1691013,
+  "curseforge_status": "submitted; uploading",
+  "known_limitations": [
+    "English fallback text remains",
+    "Small window truncates mod title",
+    "Fabric and Forge not included"
+  ]
+}
