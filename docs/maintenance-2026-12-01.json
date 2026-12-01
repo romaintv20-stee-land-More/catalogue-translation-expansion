@@ -1,0 +1,31 @@
+{
+  "added": {},
+  "baseline": null,
+  "branch": "multiloader/26.3",
+  "canonical_g6_exact_match": true,
+  "changed": {},
+  "english_count": 34,
+  "head": "ef1104820b04612487094cb7e07d7fa843ede82a",
+  "locale_blobs_changed": null,
+  "name": "catalogue",
+  "official_blobs": {
+    "common/src/main/resources/assets/catalogue/lang/de_de.json": "8b9f68d2239d76570d3c5ce627a1dd7f683d6a9d",
+    "common/src/main/resources/assets/catalogue/lang/en_au.json": "ce89bdffd1bdfa6b121b3105823170d77895d30a",
+    "common/src/main/resources/assets/catalogue/lang/en_us.json": "0c5f7db9804427f99268f5e495723761b2c3626e",
+    "common/src/main/resources/assets/catalogue/lang/pl_pl.json": "9d81f5f8006a11e6491e7ce58e2a73d6631055c1",
+    "common/src/main/resources/assets/catalogue/lang/ru_ru.json": "8aace994a013c8be309da938a6cc88241b241531",
+    "common/src/main/resources/assets/catalogue/lang/zh_cn.json": "0be7a9f13d6adb01ae5c90587b1d939fc275ca81"
+  },
+  "official_locale_count": 6,
+  "official_locale_key_counts": {
+    "de_de": 2,
+    "en_au": 32,
+    "en_us": 34,
+    "pl_pl": 2,
+    "ru_ru": 32,
+    "zh_cn": 2
+  },
+  "removed": {},
+  "repository": "MrCrayfish/Catalogue",
+  "runtime_tested": false
+}

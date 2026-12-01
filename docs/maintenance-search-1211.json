@@ -1,0 +1,27 @@
+﻿{
+    "bytes":  87928,
+    "compiled_search_classes":  4,
+    "english_keys":  30,
+    "name":  "CatalogueTranslationExpansion-1.0.2-beta-neoforge-mc1.21.1-search.jar",
+    "official_overlap":  0,
+    "runtime_tested":  true,
+    "sha256":  "93799449749c0c7f2af3064d711aef10711915af38a3b1e42ba7ebe3efe1e5ba",
+    "source":  "verified published CurseForge jar",
+    "stats":  {
+                  "fallback_keys":  3234,
+                  "removed_official":  0,
+                  "removed_out_of_target":  645
+              },
+    "upstream_pin":  "85ec45d6537fd55d025a7caa02a149f870e8673c",
+    "upstream_version":  "1.11.2",
+    "upstream_file_id":  6926815,
+    "runtime_checks":  [
+                           "NeoForge 21.1.248 client main menu reached with Catalogue 1.11.2 and addon",
+                           "Language search displayed",
+                           "francais matched Canada, Switzerland, France",
+                           "Clear restored list",
+                           "pt query displayed matching Portuguese languages",
+                           "Font settings did not display search widget",
+                           "Return to language screen retained search filter"
+                       ]
+}
