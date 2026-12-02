@@ -19,10 +19,12 @@
   "tested_loader": "NeoForge 21.1.248",
   "tested_java": 21,
   "curseforge_project_id": 1691013,
-  "curseforge_status": "submitted; uploading",
+  "curseforge_status": "approved",
   "known_limitations": [
     "English fallback text remains",
     "Small window truncates mod title",
     "Fabric and Forge not included"
-  ]
+  ],
+  "observed_downloads": 13,
+  "last_check": "2026-12-02"
 }
