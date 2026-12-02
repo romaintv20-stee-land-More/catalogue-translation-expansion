@@ -1,0 +1,32 @@
+{
+  "neoforge": {
+    "upstream_filename": "catalogue-neoforge-1.12.3+26.3-signed.jar",
+    "upstream_sha256": "37afe124ff2ba62980fd5d82a3eecadebc07e22dd53dee078718e87a1eb3f938",
+    "upstream_url": "https://github.com/MrCrayfish/Catalogue/releases/download/v1.12.3%2B26.3/catalogue-neoforge-1.12.3%2B26.3-signed.jar",
+    "upstream_english_count": 34,
+    "upstream_locales": 6,
+    "existing_addon": "CatalogueTranslationExpansion-1.0.1-neoforge-mc26.3.jar",
+    "existing_sha256": "0b3def7b761ca395c9da97cdd6d1e359d9f41115c1ac21f7d2d4fd07a40f4db5",
+    "locales": 108,
+    "entries": 3634,
+    "obsolete_keys": 0,
+    "official_overlap": 0,
+    "identical_to_english": 1962,
+    "runtime_tested": false
+  },
+  "fabric": {
+    "upstream_filename": "catalogue-fabric-1.12.3+26.3-signed.jar",
+    "upstream_sha256": "ee30894fd2c5c3f21226d4b9a0bb3ecb919af337254b982ba2770b588527f3f1",
+    "upstream_url": "https://github.com/MrCrayfish/Catalogue/releases/download/v1.12.3%2B26.3/catalogue-fabric-1.12.3%2B26.3-signed.jar",
+    "upstream_english_count": 34,
+    "upstream_locales": 6,
+    "existing_addon": "CatalogueTranslationExpansion-1.0.1-fabric-mc26.3.jar",
+    "existing_sha256": "191a12968a65d8113ee92a53e7a2c72e5679ecf16bd7ca857fa110d8dfdda2cd",
+    "locales": 108,
+    "entries": 3634,
+    "obsolete_keys": 0,
+    "official_overlap": 0,
+    "identical_to_english": 1962,
+    "runtime_tested": false
+  }
+}
