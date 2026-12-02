@@ -1,0 +1,48 @@
+{
+  "neoforge": {
+    "candidate": "release-candidates/1.0.2/CatalogueTranslationExpansion-1.0.2-neoforge-mc26.3.jar",
+    "sha256": "b0736c471d0629b0fa6a375a012223d760913d145ffaec6d972d382244fcf79d",
+    "locales": 108,
+    "entries": 3634,
+    "remaining_english_matches": 1394,
+    "new_entries_this_round": 136,
+    "english_matches_removed_this_round": 136,
+    "obsolete_keys": 0,
+    "official_overlap": 0,
+    "runtime_tested": true,
+    "publication_ready": true,
+    "release_stage": "release candidate",
+    "curseforge_status": "not submitted",
+    "resource_bytes_unchanged": true,
+    "client_startup_and_resource_load_passed": true,
+    "qa_scope": "exact final candidate; startup and resource loading only; no visual UI interaction",
+    "tested_loader": "NeoForge 26.3.0.118",
+    "tested_java": 25,
+    "known_limitations": [
+      "1394 English-identical entries include untranslated and legitimate identical strings",
+      "Native review pending",
+      "Test environment OpenAL audio unavailable; initial simulationDistance option reset",
+      "No visual inspection of Catalogue menu this run"
+    ]
+  },
+  "fabric": {
+    "candidate": "release-candidates/1.0.2/CatalogueTranslationExpansion-1.0.2-fabric-mc26.3.jar",
+    "sha256": "d135185e25269a3c00450891ea0329faa74e431bf78603a536c458631ba76201",
+    "locales": 108,
+    "entries": 3634,
+    "remaining_english_matches": 1394,
+    "new_entries_this_round": 136,
+    "english_matches_removed_this_round": 136,
+    "obsolete_keys": 0,
+    "official_overlap": 0,
+    "runtime_tested": false,
+    "publication_ready": false,
+    "release_stage": "candidate",
+    "curseforge_status": "not submitted",
+    "resource_bytes_unchanged": true,
+    "qa_scope": "archive integrity and language data validated; exact Fabric runtime not tested",
+    "known_limitations": [
+      "Fabric runtime not tested; cannot infer compatibility from NeoForge startup"
+    ]
+  }
+}
