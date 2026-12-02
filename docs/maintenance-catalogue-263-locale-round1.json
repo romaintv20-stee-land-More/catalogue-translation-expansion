@@ -1,0 +1,34 @@
+{
+  "locales": [
+    "eo_uy",
+    "mk_mk",
+    "uz_uz"
+  ],
+  "native_review_pending": true,
+  "candidates": {
+    "neoforge": {
+      "candidate": "CatalogueTranslationExpansion-1.0.2-beta-neoforge-mc26.3.jar",
+      "sha256": "27c4dbbea967b32ac06a00c0f4f95ed512758994bfb30c1d2002e502e3073318",
+      "locales": 108,
+      "entries": 3634,
+      "remaining_english_matches": 1860,
+      "new_translated_entries": 102,
+      "obsolete_keys": 0,
+      "official_overlap": 0,
+      "runtime_tested": false,
+      "publication_ready": false
+    },
+    "fabric": {
+      "candidate": "CatalogueTranslationExpansion-1.0.2-beta-fabric-mc26.3.jar",
+      "sha256": "f74c4f66dc58b32f3b282deda2b67edbabc9079e2a5b930919523ee8627e6404",
+      "locales": 108,
+      "entries": 3634,
+      "remaining_english_matches": 1860,
+      "new_translated_entries": 102,
+      "obsolete_keys": 0,
+      "official_overlap": 0,
+      "runtime_tested": false,
+      "publication_ready": false
+    }
+  }
+}
